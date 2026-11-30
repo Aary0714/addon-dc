@@ -9267,6 +9267,42 @@ module.exports = [
     ]
   },
   {
+    "tmdbId": 984791,
+    "title": "Plumber's Quack",
+    "type": "movie",
+    "imdbId": "tmdb_984791",
+    "id": "dc_tmdb_984791",
+    "releaseYear": "2020",
+    "poster": "https://image.tmdb.org/t/p/w500/qNnRFH5t9xWMIk8nTgqbxTZ37Gm.jpg",
+    "ratings": [],
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ]
+  },
+  {
+    "tmdbId": 984772,
+    "title": "Rhino Ya Don't",
+    "type": "movie",
+    "imdbId": "tmdb_984772",
+    "id": "dc_tmdb_984772",
+    "releaseYear": "2020",
+    "poster": "https://image.tmdb.org/t/p/w500/s2qEyf8fW8yQs5G32VKmTz6IUWB.jpg",
+    "ratings": [],
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      }
+    ]
+  },
+  {
     "tmdbId": 732450,
     "title": "Batman: Soul of the Dragon",
     "type": "movie",
