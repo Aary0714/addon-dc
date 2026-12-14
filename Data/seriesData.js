@@ -346,7 +346,7 @@ module.exports = [
     "tmdbId": 95350,
     "type": "series",
     "title": "Lanterns",
-    "poster": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
     "overview": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
     "releaseYear": "2026",
     "releaseDate": "2026-08-16"
